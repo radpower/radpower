@@ -54,6 +54,10 @@ My university background covers **C**, **C++**, **Java**, **Python**, **SQL**, p
 ### Activity
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/radpower/radpower/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+</p>
+
+<p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=radpower&bg_color=090a0f&color=a1a1aa&line=8b5cf6&point=22d3ee&area=true&area_color=1e3a8a&hide_border=true&radius=16&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" width="100%" />
 </p>
 
