@@ -23,6 +23,10 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
+      - name: Style purple snake body with lighter lavender head
+        run: |
+          sed -i 's|</style>|.s{fill:#8b5cf6!important}.s.s0{fill:#d8b4fe!important}</style>|' dist/github-contribution-grid-snake-dark.svg
+
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
