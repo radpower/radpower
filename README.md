@@ -38,7 +38,7 @@ My university background covers **C**, **C++**, **Java**, **Python**, **SQL**, p
 ### Engineering & Background
 
 <p align="center">
-  <img src="./assets/workflow-animated.svg" alt="Engineering Pipeline and Academic Roots" width="99%" />
+  <img src="./assets/workflow-v2.svg" alt="Engineering Pipeline and Academic Roots" width="99%" />
 </p>
 
 <br />
