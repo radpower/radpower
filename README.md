@@ -26,11 +26,11 @@ My university background covers **C**, **C++**, **Java**, **Python**, **SQL**, p
 ### Selected Projects
 
 <p align="center">
-  <a href="https://github.com/radpower/prism-wealth-advisor"><img src="./assets/prism-card.svg" alt="Prism — Wealth Advisor" width="49%" /></a>
-  <a href="https://github.com/radpower/ZeroNoise"><img src="./assets/zeronoise-card.svg" alt="ZeroNoise" width="49%" /></a>
+  <a href="https://github.com/radpower/prism-wealth-advisor"><img src="./assets/prism-card-v2.svg" alt="Prism — Wealth Advisor" width="49%" /></a>
+  <a href="https://github.com/radpower/ZeroNoise"><img src="./assets/zeronoise-card-v2.svg" alt="ZeroNoise" width="49%" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/radpower/vigia-weather-dashboard"><img src="./assets/vigia-card.svg" alt="Vigia — Weather Dashboard" width="99%" /></a>
+  <a href="https://github.com/radpower/vigia-weather-dashboard"><img src="./assets/vigia-card-v2.svg" alt="Vigia — Weather Dashboard" width="99%" /></a>
 </p>
 
 <br />
