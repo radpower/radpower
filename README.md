@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-art.svg" alt="Afonso Ferreira" width="100%" />
+  <img src="./assets/hero-art.svg" alt="Afonso Ferreira — Full-Stack, Systems & AI Engineering" width="100%" />
 </p>
 
 <p align="center">
@@ -17,9 +17,9 @@
 
 <br />
 
-I'm Afonso, a computer science student in Portugal who has studied at **UC** (Universidade de Coimbra) and **UBI** (Universidade da Beira Interior). I build complete web applications and native Windows desktop software, handling everything from UI and state management down to Rust backends and cloud sync.
+Computer science student in Portugal with time at **UC** (Universidade de Coimbra) and **UBI** (Universidade da Beira Interior). I build complete web applications and native Windows desktop software, handling everything from UI and state management down to Rust backends and cloud sync.
 
-From university I have a solid base in **C**, **C++**, **Java**, **Python**, **SQL**, plus the basics of **OCaml** from a few years ago. I use AI heavily to build larger projects faster, then debug manually, review the code myself, and check security before anything goes live.
+My university background covers **C**, **C++**, **Java**, **Python**, **SQL**, plus the basics of **OCaml** from a few years ago. On larger personal projects I work heavily with AI to move fast, then debug by hand, review the code myself, and put security first before anything gets deployed.
 
 <br />
 
@@ -35,6 +35,14 @@ From university I have a solid base in **C**, **C++**, **Java**, **Python**, **S
 
 <br />
 
+### Engineering & Background
+
+<p align="center">
+  <img src="./assets/bento-workflow.svg" alt="Engineering Pipeline and Academic Roots" width="99%" />
+</p>
+
+<br />
+
 ### Stack
 
 <p align="center">
@@ -46,7 +54,7 @@ From university I have a solid base in **C**, **C++**, **Java**, **Python**, **S
 ### Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=radpower&bg_color=0d0d0f&color=a1a1aa&line=e4e4e7&point=ffffff&area=true&area_color=27272a&hide_border=true&radius=14&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=radpower&bg_color=090a0f&color=a1a1aa&line=8b5cf6&point=22d3ee&area=true&area_color=1e3a8a&hide_border=true&radius=16&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" width="100%" />
 </p>
 
 <!-- Uncomment once you complete any free AI certificates:
@@ -54,8 +62,8 @@ From university I have a solid base in **C**, **C++**, **Java**, **Python**, **S
 
 ### Certifications
 
-- [Elements of AI](https://certificates.mooc.fi/...) (University of Helsinki)
-- [Hugging Face Course](https://huggingface.co/...) (Hugging Face)
+- [Elements of AI](https://certificates.mooc.fi/...) — University of Helsinki
+- [Hugging Face Course](https://huggingface.co/...) — Hugging Face
 -->
 
 <br />
