@@ -1,64 +1,46 @@
-<svg width="1180" height="190" viewBox="0 0 1180 190" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vigia — Weather Dashboard">
+<svg width="1180" height="184" viewBox="0 0 1180 184" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vigia — Weather Dashboard">
   <defs>
-    <linearGradient id="v-bg" x1="0" y1="0" x2="1180" y2="190" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090A0F"/>
-      <stop offset="100%" stop-color="#0C101B"/>
-    </linearGradient>
-    <radialGradient id="v-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 95) scale(340 160)">
-      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#090A0F" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="v-curve" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#60A5FA"/>
-      <stop offset="50%" stop-color="#22D3EE"/>
-      <stop offset="100%" stop-color="#A78BFA"/>
-    </linearGradient>
     <clipPath id="v-clip">
-      <rect x="1" y="1" width="1178" height="188" rx="18"/>
+      <rect x="1" y="1" width="1178" height="182" rx="14"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#v-clip)">
-    <rect width="1180" height="190" fill="url(#v-bg)"/>
-    <rect width="1180" height="190" fill="url(#v-glow)"/>
+    <rect width="1180" height="184" fill="#0D0D0F"/>
 
     <!-- Left Text -->
-    <text x="28" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.12em" fill="#60A5FA">03 · WEATHER DATA / OFFLINE PWA</text>
-    <text x="28" y="74" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif" font-size="25" font-weight="650" letter-spacing="-0.02em" fill="#FAFAFA">Vigia — Weather Dashboard</text>
-    <text x="28" y="106" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="14" fill="#A1A1AA">Installable meteorological dashboard for Portugal pulling official IPMA warnings,</text>
-    <text x="28" y="126" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="14" fill="#A1A1AA">multi-day forecasts, an interactive map, and offline caching.</text>
+    <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.08em" fill="#71717A">OFFLINE WEATHER PWA</text>
+    <text x="28" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#F4F4F5">Vigia</text>
+    <text x="108" y="72" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" fill="#A1A1AA">Weather Dashboard</text>
 
-    <text x="28" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#52525B">JavaScript · HTML5 · PWA · IPMA API · Offline-First</text>
+    <text x="28" y="106" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">Installable weather dashboard for Portugal pulling official IPMA warnings,</text>
+    <text x="28" y="125" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">multi-day forecasts, an interactive map, and offline caching.</text>
 
-    <!-- Right Mini UI Mockup: Radar + Forecast -->
-    <g transform="translate(690, 22)">
-      <rect width="462" height="146" rx="14" fill="#0D0F18" stroke="#27272A" stroke-width="1"/>
-      <!-- Radar circles -->
-      <g transform="translate(76, 73)">
-        <circle cx="0" cy="0" r="50" stroke="#1E293B" stroke-width="1"/>
-        <circle cx="0" cy="0" r="33" stroke="#1E3A8A" stroke-width="1"/>
-        <circle cx="0" cy="0" r="16" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1"/>
-        <line x1="-50" y1="0" x2="50" y2="0" stroke="#1E293B" stroke-width="1"/>
-        <line x1="0" y1="-50" x2="0" y2="50" stroke="#1E293B" stroke-width="1"/>
-        <circle cx="14" cy="-12" r="4" fill="#22D3EE">
-          <animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="-18" cy="14" r="3" fill="#A78BFA"/>
+    <text x="28" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#52525B">JavaScript · HTML5 · PWA · IPMA API · Offline-First</text>
+
+    <!-- Right Mini UI Mockup (Matte Monochrome Weather Panel) -->
+    <g transform="translate(690, 20)">
+      <rect width="462" height="144" rx="10" fill="#131316" stroke="#27272A" stroke-width="1"/>
+      <g transform="translate(76, 72)">
+        <circle cx="0" cy="0" r="48" stroke="#27272A" stroke-width="1"/>
+        <circle cx="0" cy="0" r="32" stroke="#3F3F46" stroke-width="1"/>
+        <circle cx="0" cy="0" r="15" stroke="#71717A" stroke-width="1"/>
+        <line x1="-48" y1="0" x2="48" y2="0" stroke="#27272A" stroke-width="1"/>
+        <line x1="0" y1="-48" x2="0" y2="48" stroke="#27272A" stroke-width="1"/>
+        <circle cx="14" cy="-12" r="3.5" fill="#F4F4F5"/>
+        <circle cx="-18" cy="14" r="2.5" fill="#71717A"/>
       </g>
 
-      <!-- Forecast panel -->
       <text x="154" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.08em" fill="#71717A">IPMA · PORTUGAL</text>
-      <rect x="366" y="17" width="80" height="18" rx="9" fill="#172033" stroke="#3B82F6" stroke-opacity="0.5" stroke-width="1"/>
-      <text x="406" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#60A5FA">OFFLINE OK</text>
+      <text x="444" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#D4D4D8">OFFLINE READY</text>
 
-      <text x="154" y="64" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif" font-size="26" font-weight="600" fill="#FAFAFA">19°C</text>
-      <text x="228" y="61" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="12" fill="#A1A1AA">Coimbra · Partly Cloudy</text>
+      <text x="154" y="64" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#F4F4F5">19°C</text>
+      <text x="224" y="61" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#A1A1AA">Coimbra · Partly Cloudy</text>
 
-      <!-- Temperature curve -->
-      <path d="M 154 114 C 194 106, 224 88, 272 90 C 318 92, 358 108, 444 96" stroke="url(#v-curve)" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-      <text x="154" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#52525B">09H       12H       15H       18H       21H</text>
+      <path d="M 154 112 C 194 104, 224 88, 272 90 C 318 92, 358 106, 444 95" stroke="#E4E4E7" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <text x="154" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#52525B">09H       12H       15H       18H       21H</text>
     </g>
   </g>
 
-  <rect x="1" y="1" width="1178" height="188" rx="18" stroke="#27272A" stroke-width="1"/>
+  <rect x="1" y="1" width="1178" height="182" rx="14" stroke="#27272A" stroke-width="1"/>
 </svg>
