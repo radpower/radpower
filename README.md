@@ -55,8 +55,8 @@ My university background covers **C**, **C++**, **Java**, **Python**, **SQL**, p
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,rust,c,cpp,py,java,ocaml,react,vite,tailwind,tauri,linux,bash,firebase,nodejs,git,figma&perline=9&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,rust,c,cpp,py,java,ocaml,react,vite,tailwind,tauri,linux,bash,firebase,nodejs,git,figma&perline=9&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Crust%2Cc%2Ccpp%2Cpy%2Cjava%2Cocaml%2Creact%2Cvite%2Ctailwind%2Ctauri%2Clinux%2Cbash%2Cfirebase%2Cnodejs%2Cgit%2Cfigma&perline=9&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Crust%2Cc%2Ccpp%2Cpy%2Cjava%2Cocaml%2Creact%2Cvite%2Ctailwind%2Ctauri%2Clinux%2Cbash%2Cfirebase%2Cnodejs%2Cgit%2Cfigma&perline=9&theme=light" />
     <img src="https://skillicons.dev/icons?i=ts,js,rust,c,cpp,py,java,ocaml,react,vite,tailwind,tauri,linux,bash,firebase,nodejs,git,figma&perline=9&theme=dark" alt="Tech Stack" />
   </picture>
 </p>
@@ -72,18 +72,6 @@ My university background covers **C**, **C++**, **Java**, **Python**, **SQL**, p
     <img src="https://raw.githubusercontent.com/radpower/radpower/output/github-contribution-grid-snake-dark.svg?v=4" alt="Contribution Snake" width="100%" />
   </picture>
 </p>
-
-<details>
-  <summary><strong>3D Isometric Contribution Skyline</strong></summary>
-  <br />
-  <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/radpower/radpower/output/profile-3d-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/radpower/radpower/output/profile-3d-light.svg" />
-      <img src="https://raw.githubusercontent.com/radpower/radpower/output/profile-3d-dark.svg" alt="3D Isometric Contribution Skyline" width="100%" />
-    </picture>
-  </p>
-</details>
 
 <details>
   <summary><strong>Latest Activity &amp; Releases</strong></summary>
