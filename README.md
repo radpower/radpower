@@ -7,7 +7,6 @@
     <a href="https://github.com/radpower?tab=repositories">repositories</a> ·
     <a href="https://radpower.github.io/prism-wealth-advisor/">prism live</a> ·
     <a href="https://github.com/radpower/ZeroNoise">zeronoise</a> ·
-    <a href="https://github.com/radpower/vigia-weather-dashboard">vigia</a> ·
     <a href="https://radpower.github.io/vigia-weather-dashboard/">vigia live</a>
     <!-- Uncomment when ready:
     · <a href="https://linkedin.com/in/YOUR-LINKEDIN">linkedin</a>
