@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Afonso Ferreira — Full-Stack, Systems & AI Engineering" width="100%" />
+  <img src="./assets/hero-art.svg" alt="Afonso Ferreira — Full-Stack, Systems & AI Engineering" width="100%" />
 </p>
 
 <p align="center">
@@ -17,13 +17,13 @@
 
 <br />
 
-I'm Afonso, a computer science student in Portugal with time at **UC** (Universidade de Coimbra) and **UBI** (Universidade da Beira Interior).
+Computer science student in Portugal with time at **UC** (Universidade de Coimbra) and **UBI** (Universidade da Beira Interior). I build complete web applications and native Windows desktop software end to end — from UI and state management down to Rust backends, system-level logic, and cloud sync.
 
-I build full-featured web apps and native desktop software end to end, from frontend architecture and state management down to Rust backends and Windows system internals. AI is a regular part of how I work on bigger projects, though nothing goes out without manual debugging, code review, and a security pass before deploy.
+My university background covers **C**, **C++**, **Java**, **Python**, **SQL**, plus the basics of **OCaml** from a few years ago. On larger personal projects I work heavily with AI to move fast, then debug by hand, review the code myself, and put security first before anything gets deployed.
 
 <br />
 
-### Selected Work
+### Selected Projects
 
 <p align="center">
   <a href="https://github.com/radpower/prism-wealth-advisor"><img src="./assets/card-prism.svg" alt="Prism — Wealth Advisor" width="49%" /></a>
@@ -35,12 +35,27 @@ I build full-featured web apps and native desktop software end to end, from fron
 
 <br />
 
+### Engineering & Background
+
+<p align="center">
+  <img src="./assets/bento-workflow.svg" alt="Engineering Pipeline and Academic Roots" width="99%" />
+</p>
+
+<br />
+
 ### Stack
 
-**Languages** &nbsp; `TypeScript` `JavaScript` `Rust` `C` `C++` `Python` `Java` `SQL` `OCaml (basics)`  
-**Web & Desktop** &nbsp; `React` `Vite` `Tailwind CSS` `Tauri v2` `PWA` `HTML / CSS`  
-**Systems & Cloud** &nbsp; `Linux` `Bash` `PowerShell` `Firebase` `Node.js`  
-**Practice** &nbsp; `AI-assisted workflows` `Manual debugging` `Security-first deploys` `Git` `Figma`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,rust,c,cpp,py,java,ocaml,react,vite,tailwind,tauri,linux,bash,firebase,nodejs,git,figma&perline=9&theme=dark" alt="Tech Stack" />
+</p>
+
+<br />
+
+### Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=radpower&bg_color=090a0f&color=a1a1aa&line=8b5cf6&point=22d3ee&area=true&area_color=1e3a8a&hide_border=true&radius=16&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" width="100%" />
+</p>
 
 <!-- Uncomment once you complete any free AI certificates:
 <br />
@@ -52,8 +67,6 @@ I build full-featured web apps and native desktop software end to end, from fron
 -->
 
 <br />
-
----
 
 <p align="center">
   <samp>afonso ferreira · @radpower · portugal</samp>

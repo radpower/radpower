@@ -1,33 +1,79 @@
-<svg width="580" height="200" viewBox="0 0 580 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Prism Wealth Advisor">
+<svg width="580" height="250" viewBox="0 0 580 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Prism — Wealth Advisor">
   <defs>
-    <linearGradient id="p-bg" x1="0" y1="0" x2="580" y2="200" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B0C10"/>
-      <stop offset="100%" stop-color="#0E1018"/>
+    <linearGradient id="p-bg" x1="0" y1="0" x2="580" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090A0F"/>
+      <stop offset="100%" stop-color="#0E1019"/>
     </linearGradient>
-    <radialGradient id="p-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(520 20) scale(240 140)">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#0B0C10" stop-opacity="0"/>
+    <radialGradient id="p-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(460 60) scale(260 160)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#090A0F" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="p-area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="p-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
     <clipPath id="p-clip">
-      <rect x="1" y="1" width="578" height="198" rx="16"/>
+      <rect x="1" y="1" width="578" height="248" rx="18"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#p-clip)">
-    <rect width="580" height="200" fill="url(#p-bg)"/>
-    <rect width="580" height="200" fill="url(#p-glow)"/>
+    <rect width="580" height="250" fill="url(#p-bg)"/>
+    <rect width="580" height="250" fill="url(#p-glow)"/>
 
-    <text x="28" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.12em" fill="#A78BFA">01 · WEB APP / PWA</text>
-    <text x="552" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#22D3EE">LIVE DEMO ↗</text>
+    <!-- Left Content -->
+    <text x="26" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.12em" fill="#A78BFA">01 · FINTECH PWA</text>
 
-    <text x="28" y="76" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif" font-size="24" font-weight="600" letter-spacing="-0.02em" fill="#FAFAFA">Prism — Wealth Advisor</text>
+    <text x="26" y="72" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif" font-size="25" font-weight="650" letter-spacing="-0.02em" fill="#FAFAFA">Prism</text>
+    <text x="26" y="94" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="500" fill="#71717A">Wealth Advisor · Portugal (€)</text>
 
-    <text x="28" y="108" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="14" fill="#A1A1AA">Full personal finance &amp; life hub PWA for Portugal (€) with</text>
-    <text x="28" y="128" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="14" fill="#A1A1AA">EN / PT-PT localization, Firebase sync, and offline support.</text>
+    <text x="26" y="128" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="13" fill="#A1A1AA">Full personal finance &amp; life hub</text>
+    <text x="26" y="146" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="13" fill="#A1A1AA">with EN / PT-PT support, Firebase</text>
+    <text x="26" y="164" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="13" fill="#A1A1AA">sync, and offline installability.</text>
 
-    <line x1="28" y1="154" x2="552" y2="154" stroke="#27272A" stroke-opacity="0.7" stroke-width="1"/>
-    <text x="28" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#71717A">TypeScript · React · Vite · Tailwind · Firebase</text>
+    <!-- Live pill -->
+    <rect x="26" y="188" width="96" height="26" rx="13" fill="#131624" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="40" cy="201" r="3" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="50" y="205" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#22D3EE">LIVE ↗</text>
+
+    <!-- Bottom tech line -->
+    <text x="26" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#52525B">TypeScript · React · Vite · Tailwind · Firebase</text>
+
+    <!-- Right Mini UI Mockup: Fintech Dashboard -->
+    <g transform="translate(278, 28)">
+      <rect width="276" height="190" rx="14" fill="#0D0F18" stroke="#27272A" stroke-width="1"/>
+      <!-- Header -->
+      <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.08em" fill="#71717A">NET WORTH · EUR</text>
+      <rect x="214" y="14" width="46" height="16" rx="8" fill="#162228"/>
+      <text x="237" y="25" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#22D3EE">+12.4%</text>
+
+      <text x="16" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="600" fill="#FAFAFA">€24,890.00</text>
+
+      <!-- Chart grid -->
+      <line x1="16" y1="80" x2="260" y2="80" stroke="#1E202B" stroke-width="1"/>
+      <line x1="16" y1="106" x2="260" y2="106" stroke="#1E202B" stroke-width="1"/>
+      <line x1="16" y1="132" x2="260" y2="132" stroke="#1E202B" stroke-width="1"/>
+
+      <!-- Curved Area Chart -->
+      <path d="M 16 128 C 52 122, 68 112, 98 104 C 128 96, 148 110, 178 90 C 208 70, 232 76, 260 66 L 260 140 L 16 140 Z" fill="url(#p-area)"/>
+      <path d="M 16 128 C 52 122, 68 112, 98 104 C 128 96, 148 110, 178 90 C 208 70, 232 76, 260 66" stroke="url(#p-line)" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+      <circle cx="260" cy="66" r="4" fill="#22D3EE"/>
+      <circle cx="260" cy="66" r="8" fill="#22D3EE" fill-opacity="0.22"/>
+
+      <!-- Allocation bar -->
+      <rect x="16" y="156" width="112" height="6" rx="3" fill="#8B5CF6"/>
+      <rect x="132" y="156" width="76" height="6" rx="3" fill="#22D3EE"/>
+      <rect x="212" y="156" width="48" height="6" rx="3" fill="#1D4ED8"/>
+
+      <text x="16" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#71717A">SAVINGS 46% · ETF 31% · CASH 23%</text>
+    </g>
   </g>
 
-  <rect x="1" y="1" width="578" height="198" rx="16" stroke="#27272A" stroke-width="1"/>
+  <rect x="1" y="1" width="578" height="248" rx="18" stroke="#27272A" stroke-width="1"/>
 </svg>
