@@ -54,7 +54,7 @@ My university background covers **C**, **C++**, **Java**, **Python**, **SQL**, p
 ### Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/radpower/radpower/output/github-contribution-grid-snake-dark.svg?v=3" alt="Contribution Snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/radpower/radpower/output/github-contribution-grid-snake-dark.svg?v=4" alt="Contribution Snake" width="100%" />
 </p>
 
 <!-- Uncomment once you complete any free AI certificates:
