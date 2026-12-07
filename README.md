@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-art.svg?v=2" alt="Afonso Ferreira — Full-Stack, Systems & AI Engineering" width="100%" />
+  <img src="./assets/hero-art.png" alt="Afonso Ferreira — Full-Stack, Systems & AI Engineering" width="100%" />
 </p>
 
 <p align="center">
@@ -26,11 +26,11 @@ My university background covers **C**, **C++**, **Java**, **Python**, **SQL**, p
 ### Selected Projects
 
 <p align="center">
-  <a href="https://github.com/radpower/prism-wealth-advisor"><img src="./assets/card-prism.svg?v=2" alt="Prism — Wealth Advisor" width="49%" /></a>
-  <a href="https://github.com/radpower/ZeroNoise"><img src="./assets/card-zeronoise.svg?v=2" alt="ZeroNoise" width="49%" /></a>
+  <a href="https://github.com/radpower/prism-wealth-advisor"><img src="./assets/card-prism.png" alt="Prism — Wealth Advisor" width="49%" /></a>
+  <a href="https://github.com/radpower/ZeroNoise"><img src="./assets/card-zeronoise.png" alt="ZeroNoise" width="49%" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/radpower/vigia-weather-dashboard"><img src="./assets/card-vigia.svg?v=2" alt="Vigia — Weather Dashboard" width="99%" /></a>
+  <a href="https://github.com/radpower/vigia-weather-dashboard"><img src="./assets/card-vigia.png" alt="Vigia — Weather Dashboard" width="99%" /></a>
 </p>
 
 <br />
@@ -38,7 +38,7 @@ My university background covers **C**, **C++**, **Java**, **Python**, **SQL**, p
 ### Engineering & Background
 
 <p align="center">
-  <img src="./assets/bento-workflow.svg?v=2" alt="Engineering Pipeline and Academic Roots" width="99%" />
+  <img src="./assets/bento-workflow.png" alt="Engineering Pipeline and Academic Roots" width="99%" />
 </p>
 
 <br />
