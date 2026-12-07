@@ -1,0 +1,76 @@
+name: Update Profile Visuals & Activity
+
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate Dark & Light Contribution Snakes
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake-light.svg?palette=github-light
+
+      - name: Style purple snake body with lighter lavender head
+        run: |
+          sed -i 's|</style>|.s{fill:#8b5cf6!important}.s.s0{fill:#d8b4fe!important}</style>|' dist/github-contribution-grid-snake-dark.svg
+          sed -i 's|</style>|.s{fill:#7c3aed!important}.s.s0{fill:#c084fc!important}</style>|' dist/github-contribution-grid-snake-light.svg
+
+      - name: Generate 3D Isometric Contribution Skyline (Dark & Light)
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Collect 3D Contribution SVGs into dist
+        run: |
+          mkdir -p dist
+          cp -f profile-3d-contrib/profile-night-green.svg dist/profile-3d-dark.svg || true
+          cp -f profile-3d-contrib/profile-green.svg dist/profile-3d-light.svg || true
+
+      - name: Generate Self-Hosted Live Metrics SVG & Update Activity Feed
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+          OUT_SVG: dist/metrics-live.svg
+          README_PATH: README.md
+        run: node scripts/generate-metrics.mjs
+
+      - name: Push generated SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit updated Activity Feed to main (if changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: auto-update latest activity feed"
+            git push origin HEAD:main
+          fi

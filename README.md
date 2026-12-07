@@ -38,7 +38,15 @@ My university background covers **C**, **C++**, **Java**, **Python**, **SQL**, p
 ### Engineering & Background
 
 <p align="center">
-  <img src="./assets/workflow-v2.svg" alt="Engineering Pipeline and Academic Roots" width="99%" />
+  <img src="./assets/workflow-v2.svg" alt="Engineering Pipeline and Academic Roots (UC / UBI)" width="99%" />
+</p>
+
+<br />
+
+### Live Metrics
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/radpower/radpower/output/metrics-live.svg" alt="Live GitHub Codebase Metrics" width="99%" />
 </p>
 
 <br />
@@ -46,7 +54,11 @@ My university background covers **C**, **C++**, **Java**, **Python**, **SQL**, p
 ### Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,rust,c,cpp,py,java,ocaml,react,vite,tailwind,tauri,linux,bash,firebase,nodejs,git,figma&perline=9&theme=dark" alt="Tech Stack" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,rust,c,cpp,py,java,ocaml,react,vite,tailwind,tauri,linux,bash,firebase,nodejs,git,figma&perline=9&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,rust,c,cpp,py,java,ocaml,react,vite,tailwind,tauri,linux,bash,firebase,nodejs,git,figma&perline=9&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts,js,rust,c,cpp,py,java,ocaml,react,vite,tailwind,tauri,linux,bash,firebase,nodejs,git,figma&perline=9&theme=dark" alt="Tech Stack" />
+  </picture>
 </p>
 
 <br />
@@ -54,8 +66,44 @@ My university background covers **C**, **C++**, **Java**, **Python**, **SQL**, p
 ### Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/radpower/radpower/output/github-contribution-grid-snake-dark.svg?v=4" alt="Contribution Snake" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/radpower/radpower/output/github-contribution-grid-snake-dark.svg?v=4" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/radpower/radpower/output/github-contribution-grid-snake-light.svg?v=1" />
+    <img src="https://raw.githubusercontent.com/radpower/radpower/output/github-contribution-grid-snake-dark.svg?v=4" alt="Contribution Snake" width="100%" />
+  </picture>
 </p>
+
+<details>
+  <summary><strong>3D Isometric Contribution Skyline</strong></summary>
+  <br />
+  <p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/radpower/radpower/output/profile-3d-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/radpower/radpower/output/profile-3d-light.svg" />
+      <img src="https://raw.githubusercontent.com/radpower/radpower/output/profile-3d-dark.svg" alt="3D Isometric Contribution Skyline" width="100%" />
+    </picture>
+  </p>
+</details>
+
+<details>
+  <summary><strong>Latest Activity &amp; Releases</strong></summary>
+  <br />
+
+<!-- ACTIVITY:START -->
+- **2026-12-06** · Updated [`ZeroNoise`](https://github.com/radpower/ZeroNoise)
+<!-- ACTIVITY:END -->
+
+</details>
+
+<details>
+  <summary><strong>Academic Coursework &amp; Foundations (UC / UBI)</strong></summary>
+  <br />
+
+- **Systems &amp; Low-Level:** C, C++, Linux, Bash, memory management, processes &amp; concurrency
+- **Algorithms &amp; Theory:** Data structures, graph algorithms, complexity analysis, functional programming basics (OCaml)
+- **Software Engineering &amp; Data:** Object-oriented design (Java), scripting &amp; automation (Python), relational modeling &amp; SQL
+
+</details>
 
 <!-- Uncomment once you complete any free AI certificates:
 <br />
