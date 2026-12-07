@@ -26,7 +26,7 @@ My university background covers **C**, **C++**, **Java**, **Python**, **SQL**, p
 ### Selected Projects
 
 <p align="center">
-  <a href="https://github.com/radpower/prism-wealth-advisor"><img src="./assets/prism-card-v3.svg" alt="Prism — Wealth Advisor" width="49%" /></a>
+  <a href="https://github.com/radpower/prism-wealth-advisor"><img src="./assets/prism-card-v4.svg" alt="Prism — Wealth Advisor" width="49%" /></a>
   <a href="https://github.com/radpower/ZeroNoise"><img src="./assets/zeronoise-card-v3.svg" alt="ZeroNoise" width="49%" /></a>
 </p>
 <p align="center">
