@@ -78,9 +78,9 @@ My university background covers **C**, **C++**, **Java**, **Python**, **SQL**, p
   <br />
 
 <!-- ACTIVITY:START -->
-- **2026-12-07** · Updated [`vigia-weather-dashboard`](https://github.com/radpower/vigia-weather-dashboard)
+- **2026-12-08** · Updated [`mexc-quant`](https://github.com/radpower/mexc-quant)
 - **2026-12-07** · Updated [`prism-wealth-advisor`](https://github.com/radpower/prism-wealth-advisor)
-- **2026-12-06** · Updated [`ZeroNoise`](https://github.com/radpower/ZeroNoise)
+- **2026-12-07** · Updated [`ZeroNoise`](https://github.com/radpower/ZeroNoise)
 <!-- ACTIVITY:END -->
 
 </details>
