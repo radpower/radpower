@@ -1,0 +1,46 @@
+<svg width="1180" height="156" viewBox="0 0 1180 156" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Live GitHub Metrics for @radpower">
+  <defs>
+    <linearGradient id="m-bg" x1="0" y1="0" x2="1180" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#08090F"/>
+      <stop offset="100%" stop-color="#0D111C"/>
+    </linearGradient>
+    <linearGradient id="m-border" x1="0" y1="0" x2="1180" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#27272A" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.45"/>
+    </linearGradient>
+    <clipPath id="m-clip"><rect x="1" y="1" width="1178" height="154" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#m-clip)">
+    <rect width="1180" height="156" fill="url(#m-bg)"/>
+
+    <!-- Left: Real Language Breakdown -->
+    <circle cx="33" cy="30" r="3.5" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="45" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1" fill="#94A3B8">LIVE CODEBASE BREAKDOWN · AUTO-UPDATED 2026-12-11</text>
+
+    <text x="28" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="20" font-weight="650" fill="#F8FAFC">Most Used Languages Across Public Projects</text>
+
+    <rect x="28" y="92" width="636" height="10" rx="5" fill="#181C2A"/>
+    <rect x="28" y="92" width="456" height="10" rx="4" fill="#38BDF8"/><rect x="488" y="92" width="128" height="10" rx="4" fill="#F97316"/><rect x="620" y="92" width="20" height="10" rx="4" fill="#A78BFA"/><rect x="644" y="92" width="12" height="10" rx="4" fill="#FACC15"/><rect x="660" y="92" width="8" height="10" rx="4" fill="#34D399"/>
+    <circle cx="33" cy="126" r="4" fill="#38BDF8"/><text x="43" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#CBD5E1">TypeScript 73.6%</text><circle cx="171" cy="126" r="4" fill="#F97316"/><text x="181" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#CBD5E1">Rust 20.7%</text><circle cx="265.8" cy="126" r="4" fill="#A78BFA"/><text x="275.8" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#CBD5E1">CSS 3.2%</text><circle cx="353.4" cy="126" r="4" fill="#FACC15"/><text x="363.4" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#CBD5E1">JavaScript 2%</text><circle cx="491.4" cy="126" r="4" fill="#34D399"/><text x="501.4" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#CBD5E1">HTML 0.4%</text>
+
+    <!-- Divider -->
+    <line x1="704" y1="24" x2="704" y2="132" stroke="#27272A" stroke-width="1"/>
+
+    <!-- Right: 3 Live Stat Tiles -->
+    <rect x="732" y="32" width="132" height="92" rx="12" fill="#101422" stroke="#8B5CF6" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="748" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#A78BFA">PUBLIC REPOS</text>
+    <text x="748" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="30" font-weight="700" fill="#FAFAFA">5</text>
+
+    <rect x="880" y="32" width="132" height="92" rx="12" fill="#101422" stroke="#10B981" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="896" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#34D399">ZERONOISE</text>
+    <text x="896" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="26" font-weight="700" fill="#FAFAFA">v2.1.1</text>
+
+    <rect x="1028" y="32" width="124" height="92" rx="12" fill="#101422" stroke="#22D3EE" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="1044" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#22D3EE">TOP STACK</text>
+    <text x="1044" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="700" fill="#FAFAFA">TS · Rust</text>
+  </g>
+  <rect x="1" y="1" width="1178" height="154" rx="18" stroke="url(#m-border)" stroke-width="1.2"/>
+</svg>
