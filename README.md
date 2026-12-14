@@ -78,7 +78,7 @@ My university background covers **C**, **C++**, **Java**, **Python**, **SQL**, p
   <br />
 
 <!-- ACTIVITY:START -->
-- **2026-12-13** · Released [`mexc-quant v3.4.0`](https://github.com/radpower/mexc-quant/releases/tag/v3.4.0)
+- **2026-12-13** · Updated [`mexc-quant`](https://github.com/radpower/mexc-quant)
 - **2026-12-08** · Updated [`mexc-quant`](https://github.com/radpower/mexc-quant)
 <!-- ACTIVITY:END -->
 
