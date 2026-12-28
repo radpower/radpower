@@ -79,9 +79,6 @@ My university background covers **C**, **C++**, **Java**, **Python**, **SQL**, p
 
 <!-- ACTIVITY:START -->
 - **2026-12-26** · Updated [`ZeroNoise`](https://github.com/radpower/ZeroNoise)
-- **2026-12-25** · Updated [`sourcetify`](https://github.com/radpower/sourcetify)
-- **2026-12-21** · Updated [`vellum`](https://github.com/radpower/vellum)
-- **2026-12-20** · Updated [`sourcetify`](https://github.com/radpower/sourcetify)
 <!-- ACTIVITY:END -->
 
 </details>
